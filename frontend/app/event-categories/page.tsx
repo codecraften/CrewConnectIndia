@@ -5,9 +5,9 @@ import { eventCategories } from "../home/Event-Categories/eventCategoriesData";
 import styles from "./EventCategories.module.css";
 
 export const metadata: Metadata = {
-  title: "Event Categories | CrewConnect Gujarat",
+  title: "Event Categories | CrewConnect India",
   description:
-    "Explore professional event staffing solutions for weddings, corporate events, exhibitions, concerts, festivals and more across Gujarat.",
+    "Explore professional event staffing solutions for weddings, corporate events, exhibitions, concerts, festivals and more across India.",
 };
 
 export default function EventCategoriesPage() {
@@ -29,7 +29,7 @@ export default function EventCategoriesPage() {
               </h1>
               <div className={styles.headingRight}>
                 <p>
-                  Every event has different staffing requirements. Explore our event categories and discover reliable, trained professionals for your next event across Gujarat.
+                  Every event has different staffing requirements. Explore our event categories and discover reliable, trained professionals for your next event across India.
                 </p>
               </div>
             </div>

@@ -68,7 +68,7 @@ export default function SiteFooter() {
             <p className={styles.blurb}>
               Direct-dispatch staging, luxury hospitality, technical crews, and
               credentialed event logistics across prime convention and cultural
-              centers of Gujarat.
+              centers of India.
             </p>
           </div>
 
@@ -96,7 +96,7 @@ export default function SiteFooter() {
         </div>
 
         <div className={styles.hubs}>
-          <p className={styles.hubsLabel}>Operational regional hubs // Gujarat</p>
+          <p className={styles.hubsLabel}>Operational regional hubs // India</p>
 
           <ul className={styles.hubList}>
             {REGIONAL_HUBS.map((hub) => (

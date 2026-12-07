@@ -5,8 +5,8 @@ import "../hire-manpower/hire-manpower.css";
 import "./join-as-staff.css";
 import StaffRegistrationWizard from "./StaffRegistrationWizard";
 
-const DESK_PHONE = "+91 9510572460";
-const DESK_PHONE_HREF = "tel:+919510572460";
+const DESK_PHONE = "+91 9327818480";
+const DESK_PHONE_HREF = "tel:+919327818480";
 
 function RosterCount() {
   const [count, setCount] = useState(0);
@@ -111,15 +111,15 @@ export default function JoinCrewPage() {
             </h1>
             <p>
               Join the CrewConnect network and share your profile for
-              consideration on suitable event work across Ahmedabad, Vadodara,
-              Surat, Gandhinagar, and beyond. Every registration is reviewed by
+              consideration on suitable event work across Ahmedabad, Jaipur,
+              Mumbai, New Delhi, and beyond. Every registration is reviewed by
               the candidate desk before any shift is offered.
             </p>
             <div className="mp-trust">
               <span>No registration fee</span>
               <span>WhatsApp verified</span>
               <span>Flexible shift work</span>
-              <span>Gujarat-wide roster</span>
+              <span>India-wide roster</span>
             </div>
           </div>
 

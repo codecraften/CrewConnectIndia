@@ -119,7 +119,7 @@ export default function ContactSupport() {
 
             <div>
               <span className={styles.bottomLabel}>OUR SERVICE NETWORK</span>
-              <p>Ahmedabad · Jaipur · Mumbai · New Delhi</p>
+              <p>PAN INDIA</p>
             </div>
           </div>
 

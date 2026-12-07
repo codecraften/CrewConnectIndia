@@ -76,7 +76,7 @@ export default function AboutUs() {
     <main id="main" className={styles.container}>
       <section className={styles.hero}>
         <div className={styles.badge}>
-          <FiMapPin size={14} /> Gujarat’s Trusted Staffing Partner
+          <FiMapPin size={14} /> India's Trusted Staffing Partner
         </div>
         <h1 className={styles.title}>
           Powering Exceptional Events with <span className={styles.highlight}>Reliable Crew</span>
@@ -115,7 +115,7 @@ export default function AboutUs() {
       <section className={styles.missionBanner}>
         <h2 className={styles.sectionTitle}>Our Mission</h2>
         <p className={styles.missionDesc}>
-          Make event staffing effortless for organizers while creating dependable, well-paid work opportunities for skilled crew members across Ahmedabad, Gandhinagar, Surat, and Vadodara.
+          Make event staffing effortless for organizers while creating dependable, well-paid work opportunities for skilled crew members across Ahmedabad, Jaipur, Mumbai, New Delhi, and other locations in India.
         </p>
       </section>
 

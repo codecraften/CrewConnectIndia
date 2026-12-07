@@ -27,9 +27,9 @@ const advantages = [
   {
     number: "03",
     icon: MapPin,
-    title: "GUJARAT-WIDE COVERAGE",
+    title: "PAN-WIDE COVERAGE",
     description:
-      "Access event staffing support across Ahmedabad, Gandhinagar, Vadodara, Surat, and other locations in Gujarat.",
+      "Access event staffing support across Ahmedabad, Jaipur, Mumbai, New Delhi, and other locations in India.",
   },
   {
     number: "04",

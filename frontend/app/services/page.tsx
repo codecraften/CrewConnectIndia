@@ -31,7 +31,7 @@ export default function ServicesPage() {
               </h1>
 
               <p>
-                The right team makes every event exceptional. From weddings and exhibitions to concerts and corporate gatherings, we provide dependable event professionals across Gujarat.
+                The right team makes every event exceptional. From weddings and exhibitions to concerts and corporate gatherings, we provide dependable event professionals across India.
               </p>
 
               <div className={styles.heroActions}>
@@ -64,7 +64,7 @@ export default function ServicesPage() {
 
               <div className={styles.heroLocation}>
                 <span className={styles.locationDot}></span>
-                SERVING ACROSS GUJARAT, INDIA
+                SERVING ACROSS PAN-INDIA
               </div>
             </div>
           </div>
