@@ -42,6 +42,7 @@
   display: flex;
   align-items: center;
   justify-content: flex-start;
+  gap: 14px;
   flex-shrink: 0;
   text-decoration: none;
   min-width: fit-content;
@@ -49,8 +50,8 @@
 
 .logo {
   display: block;
-  width: 100px;
-  height: 65px;
+  width: auto;
+  height: 72px;
   object-fit: contain;
   object-position: left center;
   flex-shrink: 0;
@@ -341,8 +342,7 @@
   }
 
   .logo {
-    width: 145px;
-    height: 58px;
+    height: 60px;
   }
 
   .brandCopy {
@@ -380,8 +380,7 @@
   }
 
   .logo {
-    width: 140px;
-    height: 55px;
+    height: 56px;
   }
 
   .menu {
@@ -398,8 +397,7 @@
   }
 
   .logo {
-    width: 125px;
-    height: 50px;
+    height: 48px;
   }
 
   .menuButton {

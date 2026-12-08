@@ -30,8 +30,8 @@ import {
   validateStep,
 } from "@/lib/booking/validation";
 
-const DESK_PHONE = "+91 9510572460";
-const DESK_PHONE_HREF = "tel:+919510572460";
+const DESK_PHONE = "+91 9327818480";
+const DESK_PHONE_HREF = "tel:+919327818480";
 
 const NAME_PATTERN = /^[A-Za-z ]+$/;
 const PHONE_PATTERN = /^[0-9]{10}$/;
@@ -617,7 +617,7 @@ export default function HireManpowerClient() {
             <div className="mp-trust">
               <span>Verified crew</span>
               <span>On-site supervisors</span>
-              <span>Gujarat-wide roster</span>
+              <span>India-wide roster</span>
               <span>Transparent commercials</span>
             </div>
           </div>

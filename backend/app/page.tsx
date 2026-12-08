@@ -42,7 +42,7 @@ export default function BackendStatusPage() {
         </p>
 
         <p style={{ color: "#777777", fontSize: "12px" }}>
-          CREWCONNECT • GUJARAT
+          CREWCONNECT • PAN INDIA • EVENT CREW NETWORK
         </p>
       </div>
     </main>

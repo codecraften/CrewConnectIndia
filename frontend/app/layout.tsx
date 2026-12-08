@@ -46,13 +46,13 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "CrewConnect | Event Staffing Gujarat",
+  title: "CrewConnect | Event Staffing India",
   description:
-    "Professional event staffing and manpower solutions across Gujarat.",
+    "Professional event staffing and manpower solutions across India.",
   icons: {
-    icon: "/logo.png",
-    shortcut: "/logo.png",
-    apple: "/logo.png",
+    icon: "/crew-connect-logo.png",
+    shortcut: "/crew-connect-logo.png",
+    apple: "/crew-connect-logo.png",
   },
 };
 

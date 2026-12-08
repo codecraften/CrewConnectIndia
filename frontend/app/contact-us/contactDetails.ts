@@ -1,11 +1,11 @@
 export const CONTACT = {
-  phoneDisplay: "+91 9510572460",
-  phoneHref: "tel:+919510572460",
-  whatsappNumber: "919510572460",
-  whatsappHref: "https://wa.me/919510572460",
+  phoneDisplay: "+91 9327818480",
+  phoneHref: "tel:+919327818480",
+  whatsappNumber: "919327818480",
+  whatsappHref: "https://wa.me/919327818480",
   deskHours: "Mon–Sat · 10:00–19:00 IST",
-  serviceLine: "Ahmedabad · Gandhinagar · Vadodara · Surat",
-  location: "Gujarat, India",
+  serviceLine: "PAN INDIA",
+  // location: "PAN INDIA",
 } as const;
 
 export const SERVICE_HUBS = [
@@ -41,9 +41,9 @@ export const ENQUIRY_TYPES = [
 
 export const ENQUIRY_CITIES = [
   "Ahmedabad",
-  "Gandhinagar",
-  "Vadodara",
-  "Surat",
-  "Other city in Gujarat",
-  "Outside Gujarat",
+  "Jaipur",
+  "Mumbai",
+  "New Delhi",
+  "Other city in India",
+  "Outside India",
 ] as const;

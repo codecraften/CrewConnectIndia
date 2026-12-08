@@ -27,7 +27,7 @@ export default function EventCategoriesSection() {
             <p className={styles.description}>
               From grand celebrations to large-scale productions,
               we provide trained and reliable event professionals
-              for every occasion across Gujarat.
+              for every occasion across India.
             </p>
           </div>
         </div>

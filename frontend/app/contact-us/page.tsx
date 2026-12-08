@@ -14,7 +14,7 @@ import styles from "./ContactUs.module.css";
 export const metadata: Metadata = {
   title: "Contact Us | CrewConnect",
   description:
-    "Talk to the CrewConnect desk about hiring event manpower, joining the crew, open jobs or an existing booking across Gujarat.",
+    "Talk to the CrewConnect desk about hiring event manpower, joining the crew, open jobs or an existing booking across India.",
 };
 
 const QUICK_ROUTES = [
@@ -30,9 +30,9 @@ const FAQS = [
       "WhatsApp is the fastest route to the desk. Share your event date, city and crew size, and the team will reply with availability and next steps. For a formal quote, submit the full booking brief through Hire Manpower — it creates a tracking ID you can check at any time.",
   },
   {
-    question: "Do you staff events outside Gujarat?",
+    question: "Do you staff events outside India?",
     answer:
-      "Regular coverage is focused on Ahmedabad, Gandhinagar, Vadodara and Surat. For events elsewhere, message the desk with your dates, city and crew size and we will confirm whether we can support it.",
+      "Regular coverage is focused on Ahmedabad, Jaipur, Mumbai and New Delhi. For events elsewhere, message the desk with your dates, city and crew size and we will confirm whether we can support it.",
   },
   {
     question: "I want to work at events. Where do I start?",
@@ -124,7 +124,7 @@ export default function ContactUsPage() {
               <span className={styles.channelBody}>
                 <span className={styles.channelLabel}>Service area</span>
                 <span className={styles.channelValue}>{CONTACT.serviceLine}</span>
-                <span className={styles.channelNote}>{CONTACT.location}</span>
+                {/* <span className={styles.channelNote}>{CONTACT.location}</span> */}
               </span>
             </div>
 
@@ -202,9 +202,9 @@ export default function ContactUsPage() {
                   <div>
                     <span className={styles.detailLabel}>Where we work</span>
                     <p className={styles.detailStrong}>{CONTACT.serviceLine}</p>
-                    <p className={styles.detailNote}>
+                    {/* <p className={styles.detailNote}>
                       Based in {CONTACT.location}. Other cities on request.
-                    </p>
+                    </p> */}
                   </div>
                 </li>
               </ul>

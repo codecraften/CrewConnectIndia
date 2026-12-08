@@ -65,13 +65,11 @@ export default function SiteHeader() {
         <div className={styles.mainbarInner}>
           <Link className={styles.brand} href="/" aria-label="CrewConnect Home">
             <Image
-              src="/logo-1.png"
+              src="/logo.png"
               alt="CrewConnect"
-              width={150}
-              height={45}
+              width={200}
+              height={100}
               priority
-              unoptimized
-              key="/logo.png"
               className={styles.logo}
             />
 
